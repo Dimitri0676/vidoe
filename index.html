@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع دردشة فيديو</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>دردشة فيديو</h1>
+        <div class="video-container">
+            <video id="localVideo" autoplay muted playsinline></video>
+            <video id="remoteVideo" autoplay playsinline></video>
+        </div>
+        <div class="controls">
+            <button id="startBtn">بدء المكالمة</button>
+            <button id="callBtn">اتصال</button>
+            <button id="hangupBtn">إنهاء المكالمة</button>
+        </div>
+        <div class="signaling">
+            <textarea id="localOffer" placeholder="العرض المحلي"></textarea>
+            <textarea id="remoteOffer" placeholder="العرض عن بعد"></textarea>
+            <button id="copyOfferBtn">نسخ العرض</button>
+            <button id="pasteOfferBtn">لصق العرض</button>
+            <button id="sendAnswerBtn">إرسال الإجابة</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
